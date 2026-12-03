@@ -1,11 +1,16 @@
 {
   "expo": {
-    "name": "TasaCuba-apk",
-    "slug": "TasaCuba-apk",
+    "name": "TasaCuba",
+    "slug": "tasacuba",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
+    "scheme": "tasacuba",
     "userInterfaceStyle": "light",
+    "plugins": ["expo-router"],
+    "experiments": {
+      "typedRoutes": true
+    },
     "ios": {
       "supportsTablet": true
     },
